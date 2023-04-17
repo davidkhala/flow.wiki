@@ -1,4 +1,3 @@
-Control-M
 - [A BMC Software](https://www.bmc.com/it-solutions/control-m.html)
 - application and data workflow orchestration
 - Product line
