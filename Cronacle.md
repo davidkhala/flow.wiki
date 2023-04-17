@@ -1,0 +1,6 @@
+- Cronacle is the subject of a 10 year co-development agreement between Redwood Software and SAP AG 
+  - the core Cronacle technology embedded into and shipped with the SAP NetWeaver-- ® web application server stack
+  - SAP selling the solution branded as SAP Central Job Scheduling by Redwood (see http://www.redwood.com/SAP/sap_central_job_scheduling.htm).
+- a real-time event-driven process automation and job scheduling solution
+- focusing on automation of business related IT workload processes based on just-in-time responses to real-time events.
+  - in addition to fulfilling the traditional enterprise challenge of managing high volume overnight background workload.
