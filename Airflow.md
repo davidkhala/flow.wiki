@@ -8,3 +8,6 @@ Deployment stack on cloud infrastructure
 
 ## deploy dags
 - https://alexandre-slp.medium.com/composer-ci-cd-pipeline-with-cloud-build-and-python-script-9ab888138e69
+
+## Operator Community
+- [DBT Operator](https://github.com/gocardless/airflow-dbt)
