@@ -1,3 +1,5 @@
+
+
 # Provision
 [ecosystem](https://airflow.apache.org/ecosystem/)
 
@@ -11,3 +13,6 @@ Deployment stack on cloud infrastructure
 
 ## Operator Community
 - [DBT Operator](https://github.com/gocardless/airflow-dbt)
+
+# Risk
+[Become yet another Hadoop](https://www.reddit.com/r/dataengineering/comments/168p757/will_airflow_become_obsolete_in_coming_years/?rdt=56383)
