@@ -1,4 +1,4 @@
-- [A BMC Software](https://www.bmc.com/it-solutions/control-m.html)
+# BMC [Control-M](https://www.bmc.com/it-solutions/control-m.html)
 - application and data workflow orchestration
 - Product line
   - on-prem license
